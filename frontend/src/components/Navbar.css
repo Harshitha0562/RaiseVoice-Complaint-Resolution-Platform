@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+.navbar{
+    height:90px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 70px;
+    background:#ffffff;
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo-icon{
+    font-size:48px;
+    color:#2563eb;
+}
+
+.logo h2{
+    font-size:34px;
+    font-weight:700;
+    color:#111827;
+}
+
+.logo span{
+    color:#2563eb;
+}
+
+.logo p{
+    color:#64748b;
+    font-size:14px;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:45px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#1e293b;
+    font-size:18px;
+    font-weight:500;
+    transition:.3s;
+    position:relative;
+}
+
+.nav-links a:hover{
+    color:#2563eb;
+}
+
+.nav-links a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-8px;
+    width:0;
+    height:3px;
+    background:#2563eb;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.nav-links a:hover::after{
+    width:100%;
+}
+
+.nav-buttons{
+    display:flex;
+    gap:18px;
+}
+
+/* ================= LOGIN BUTTON ================= */
+
+.login-btn{
+    width:160px;
+    height:56px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+
+    border:2px solid #2563eb;
+    border-radius:12px;
+
+    background:#ffffff;
+
+    color:#2563eb !important;
+    text-decoration:none;
+
+    font-size:18px;
+    font-weight:600;
+
+    transition:all .3s ease;
+}
+
+.login-btn svg{
+    color:#2563eb !important;
+    font-size:18px;
+}
+
+.login-btn:hover{
+    background:#2563eb;
+    color:#ffffff !important;
+    transform:translateY(-2px);
+    box-shadow:0 8px 20px rgba(37,99,235,.25);
+}
+
+.login-btn:hover svg{
+    color:#ffffff !important;
+}
+
+/* ================ REGISTER BUTTON ================= */
+
+.register-btn{
+    width:190px;
+    height:56px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+
+    border-radius:12px;
+    background:#2563eb;
+
+    color:#ffffff !important;
+    text-decoration:none;
+
+    font-size:18px;
+    font-weight:600;
+
+    transition:all .3s ease;
+}
+
+.register-btn svg{
+    color:#ffffff !important;
+    font-size:18px;
+}
+
+.register-btn:hover{
+    background:#1d4ed8;
+    transform:translateY(-2px);
+    box-shadow:0 8px 20px rgba(37,99,235,.25);
+}

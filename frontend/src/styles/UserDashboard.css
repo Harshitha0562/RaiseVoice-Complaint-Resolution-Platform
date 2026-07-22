@@ -1,0 +1,98 @@
+.user-dashboard{
+    min-height:100vh;
+    background:#f4f7fb;
+    padding:40px;
+}
+
+.hero-section{
+    background:linear-gradient(135deg,#2563eb,#1e40af);
+    color:white;
+    text-align:center;
+    padding:50px;
+    border-radius:15px;
+    margin-bottom:40px;
+}
+
+.hero-section h1{
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+.hero-section p{
+    font-size:18px;
+    max-width:700px;
+    margin:auto;
+    line-height:1.7;
+}
+
+.dashboard-cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.dashboard-card{
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:30px;
+
+    text-align:center;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+}
+
+.dashboard-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+}
+
+.icon{
+
+    font-size:60px;
+
+    margin-bottom:20px;
+
+}
+
+.dashboard-card h3{
+
+    color:#1e3a8a;
+
+    margin-bottom:15px;
+
+}
+
+.dashboard-card p{
+
+    color:#555;
+
+    line-height:1.6;
+
+}
+
+.logout-card{
+
+    background:#ef4444;
+
+    color:white;
+
+}
+
+.logout-card h3,
+
+.logout-card p{
+
+    color:white;
+
+}

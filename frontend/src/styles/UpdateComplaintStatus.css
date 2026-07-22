@@ -1,0 +1,50 @@
+.update-container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:80vh;
+    background:#f5f7fb;
+}
+
+.update-form{
+    width:420px;
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+.update-form h2{
+    text-align:center;
+    margin-bottom:20px;
+    color:#1e293b;
+}
+
+.update-form select,
+.update-form textarea{
+    width:100%;
+    padding:12px;
+    margin-bottom:18px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:15px;
+}
+
+.update-form textarea{
+    resize:none;
+}
+
+.update-form button{
+    width:100%;
+    padding:12px;
+    background:#2563eb;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.update-form button:hover{
+    background:#1d4ed8;
+}

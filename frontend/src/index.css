@@ -1,0 +1,180 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f5f5f5;
+}
+
+h1 {
+  text-align: center;
+  margin-top: 50px;
+}
+.dashboard{
+
+text-align:center;
+
+margin-top:40px;
+
+}
+
+.cards{
+
+display:flex;
+
+justify-content:center;
+
+gap:30px;
+
+margin-top:40px;
+
+}
+
+.card{
+
+width:220px;
+
+height:120px;
+
+background:white;
+
+border-radius:10px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:20px;
+
+cursor:pointer;
+
+box-shadow:0 0 10px lightgray;
+
+transition:0.3s;
+
+}
+
+.card:hover{
+
+transform:scale(1.05);
+
+background:#2563eb;
+
+color:white;
+
+}
+.form-container{
+    display:flex;
+    justify-content:center;
+    margin-top:40px;
+}
+
+.form-container form{
+    width:450px;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px lightgray;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.form-container input,
+.form-container textarea,
+.form-container select{
+    padding:12px;
+    font-size:16px;
+}
+
+.form-container button{
+    padding:12px;
+    background:#2563eb;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.form-container button:hover{
+    background:#1d4ed8;
+}
+.table-container{
+    width:90%;
+    margin:40px auto;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+}
+
+th,td{
+    border:1px solid #ddd;
+    padding:12px;
+    text-align:center;
+}
+
+th{
+    background:#2563eb;
+    color:white;
+}
+
+td button{
+    margin:5px;
+    padding:8px 15px;
+    cursor:pointer;
+}
+.details-container{
+
+width:70%;
+
+margin:40px auto;
+
+background:white;
+
+padding:30px;
+
+border-radius:10px;
+
+box-shadow:0 0 10px lightgray;
+
+}
+
+.details-container p{
+
+margin:15px 0;
+
+font-size:18px;
+
+}
+
+.details-container img{
+
+margin-top:20px;
+
+border-radius:10px;
+
+}
+
+.details-container button{
+
+margin-top:20px;
+
+padding:12px 25px;
+
+background:#2563eb;
+
+color:white;
+
+border:none;
+
+cursor:pointer;
+
+}

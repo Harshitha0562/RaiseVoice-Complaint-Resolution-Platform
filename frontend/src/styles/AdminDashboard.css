@@ -1,0 +1,46 @@
+.dashboard-container {
+    width: 90%;
+    margin: 30px auto;
+}
+
+.dashboard-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1f2937;
+}
+
+.complaint-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.complaint-table th {
+    background: #2563eb;
+    color: white;
+    padding: 12px;
+}
+
+.complaint-table td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.complaint-table tr:hover {
+    background: #f8fafc;
+}
+
+.complaint-table button {
+    background: #16a34a;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.complaint-table button:hover {
+    background: #15803d;
+}
