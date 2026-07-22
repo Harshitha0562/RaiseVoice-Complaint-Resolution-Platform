@@ -1,0 +1,433 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f7faff;
+    color:#1e293b;
+}
+
+.home{
+    width:100%;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    min-height:90vh;
+
+    padding:70px 8%;
+
+    background:
+        radial-gradient(circle at top right,#bfdbfe 0%,transparent 30%),
+        radial-gradient(circle at bottom left,#dbeafe 0%,transparent 35%),
+        linear-gradient(to right,#ffffff,#eef5ff);
+
+    overflow:hidden;
+
+    position:relative;
+
+}
+
+.hero-left{
+
+    width:48%;
+
+}
+
+.hero-tag{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    color:#2563eb;
+
+    font-size:22px;
+
+    font-weight:600;
+
+    margin-bottom:30px;
+
+}
+
+.tag-icon{
+
+    font-size:40px;
+
+}
+
+.hero h1{
+
+    font-size:72px;
+
+    color:#0f172a;
+
+    line-height:1.1;
+
+    font-weight:800;
+
+}
+
+.hero-line{
+
+    width:90px;
+
+    height:5px;
+
+    background:#2563eb;
+
+    border-radius:20px;
+
+    margin:30px 0;
+
+}
+
+.hero p{
+
+    font-size:22px;
+
+    line-height:1.8;
+
+    color:#475569;
+
+    width:90%;
+
+}
+
+/* Buttons */
+
+.hero-buttons{
+
+    margin-top:45px;
+
+    display:flex;
+
+    gap:20px;
+
+}
+
+.login-btn{
+
+    text-decoration:none;
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:15px 45px;
+
+    border-radius:10px;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+    box-shadow:0 10px 25px rgba(37,99,235,.25);
+
+}
+
+.login-btn:hover{
+
+    transform:translateY(-4px);
+
+    background:#1d4ed8;
+
+}
+
+.register-btn{
+
+    text-decoration:none;
+
+    border:2px solid #2563eb;
+
+    color:#2563eb;
+
+    padding:15px 45px;
+
+    border-radius:10px;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.register-btn:hover{
+
+    background:#2563eb;
+
+    color:white;
+
+}
+
+/* Right Image */
+
+.hero-right{
+
+    width:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.hero-right img{
+
+    width:100%;
+
+    max-width:700px;
+
+    animation:float 4s ease-in-out infinite;
+
+}
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-12px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+
+}
+
+/* ================= FEATURES ================= */
+
+.features{
+
+    padding:90px 8%;
+
+    background:white;
+
+    text-align:center;
+
+}
+
+.features h4{
+
+    color:#2563eb;
+
+    letter-spacing:2px;
+
+    margin-bottom:10px;
+
+}
+
+.features h2{
+
+    font-size:42px;
+
+    margin-bottom:60px;
+
+    color:#0f172a;
+
+}
+
+.feature-cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+    gap:30px;
+
+}
+
+.feature-card{
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:18px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.4s;
+
+}
+
+.feature-card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:0 18px 35px rgba(37,99,235,.18);
+
+}
+
+.feature-icon{
+
+    font-size:52px;
+
+    color:#2563eb;
+
+    margin-bottom:20px;
+
+}
+
+.feature-card h3{
+
+    margin-bottom:15px;
+
+    color:#0f172a;
+
+}
+
+.feature-card p{
+
+    color:#64748b;
+
+    line-height:1.8;
+
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+
+    background:#0f172a;
+
+    color:white;
+
+    text-align:center;
+
+    padding:45px;
+
+}
+
+footer h3{
+
+    font-size:32px;
+
+    margin-bottom:10px;
+
+}
+
+footer p{
+
+    color:#cbd5e1;
+
+    margin-bottom:15px;
+
+}
+
+footer span{
+
+    color:#94a3b8;
+
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:992px){
+
+.hero{
+
+flex-direction:column;
+
+text-align:center;
+
+padding-top:60px;
+
+}
+
+.hero-left{
+
+width:100%;
+
+}
+
+.hero-right{
+
+width:100%;
+
+margin-top:50px;
+
+}
+
+.hero p{
+
+width:100%;
+
+}
+
+.hero-buttons{
+
+justify-content:center;
+
+}
+
+.hero h1{
+
+font-size:55px;
+
+}
+
+}
+
+@media(max-width:600px){
+
+.hero h1{
+
+font-size:42px;
+
+}
+
+.hero p{
+
+font-size:18px;
+
+}
+
+.hero-buttons{
+
+flex-direction:column;
+
+}
+
+.login-btn,
+.register-btn{
+
+width:100%;
+
+text-align:center;
+
+}
+
+.features h2{
+
+font-size:32px;
+
+}
+
+}

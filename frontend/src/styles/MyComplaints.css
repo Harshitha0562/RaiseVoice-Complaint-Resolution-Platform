@@ -1,0 +1,96 @@
+.my-container{
+    width:90%;
+    margin:30px auto;
+}
+
+.my-container h2{
+    text-align:center;
+    color:#1e3a8a;
+    margin-bottom:20px;
+}
+
+.complaint-table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.complaint-table th{
+    background:#2563eb;
+    color:white;
+    padding:14px;
+}
+
+.complaint-table td{
+    padding:12px;
+    text-align:center;
+    border-bottom:1px solid #ddd;
+}
+
+.complaint-table tr:hover{
+    background:#f8fafc;
+}
+
+.status{
+    padding:6px 12px;
+    border-radius:20px;
+    color:white;
+    font-size:13px;
+    font-weight:bold;
+}
+
+.status.pending{
+    background:#f59e0b;
+}
+
+.status.assigned{
+    background:#3b82f6;
+}
+
+.status.in_progress{
+    background:#8b5cf6;
+}
+
+.status.resolved{
+    background:#22c55e;
+}
+
+.status.rejected{
+    background:#ef4444;
+}
+
+.view-btn{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:8px 14px;
+    margin-right:8px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.view-btn:hover{
+    background:#1d4ed8;
+}
+
+.delete-btn{
+    background:#ef4444;
+    color:white;
+    border:none;
+    padding:8px 14px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.delete-btn:hover{
+    background:#dc2626;
+}
+
+.empty-box{
+    text-align:center;
+    background:white;
+    padding:40px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,.1);
+}
